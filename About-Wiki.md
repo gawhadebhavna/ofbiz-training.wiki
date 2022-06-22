@@ -1,0 +1,2 @@
+1. One of the very important activities in any project is creating and maintaining documentation for your repository for the entire team to use. 
+2. GitHub repository comes with support for creating such documentation using GitHub Wiki. So, all the information about your project and its usage can be captured in the wiki.
