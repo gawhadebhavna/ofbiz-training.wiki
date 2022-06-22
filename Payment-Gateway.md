@@ -1,4 +1,4 @@
-**Definition****:-**
+**Definition**
 A payment gateway is a mechanism that reads and transfers payment information from a customer to a merchant’s bank account. Its job is to capture the data, ensure funds are available, and get a merchant paid.
 
 **How Payment Gateways Work:-**
