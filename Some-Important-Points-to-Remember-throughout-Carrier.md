@@ -17,3 +17,5 @@
 9. We should do our self retrospection on what we have done and what will we do, which should be noted down.
 
 10. Don't take shortcuts.
+
+11. You should know the price of your time.
