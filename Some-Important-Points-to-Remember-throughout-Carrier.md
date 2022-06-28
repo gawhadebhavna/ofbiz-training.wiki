@@ -22,4 +22,18 @@
 
 12. Don't promise to someone if you can't able to fulfill it. 
 
-13. If you want to do study on some topic or something, first you should know about the background history of it.
+13. If you want to do a study on some topic or something, first you should know about the background history of it.
+
+14. If you want to be a leader then first you should learn to take ownership.
+
+# Important points to grab the attention of people while giving any presentation:-
+
+1. In the first step you should identify the problem statement.
+
+2. Give them the reason for the conversation.
+
+3. The problem statement should catch the 80/20 rule.
+
+4. Should explain the ideas like storytelling to influence.
+
+5. Why should they listen to you, you must tell them the hook point.
