@@ -1,1 +1,1 @@
-[Attribute tables](https://github.com/gawhadebhavna/SessionAssignmentImages/tree/master/images)
+[Images of Listed Attribute tables.](https://github.com/gawhadebhavna/SessionAssignmentImages/tree/master/images)
