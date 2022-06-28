@@ -21,3 +21,5 @@
 11. You should know the price of your time.
 
 12. Don't promise to someone if you can't able to fulfill it. 
+
+13. If you want to do study on some topic or something, first you should know about the background history of it.
