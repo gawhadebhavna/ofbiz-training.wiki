@@ -19,3 +19,5 @@
 10. Don't take shortcuts.
 
 11. You should know the price of your time.
+
+12. Don't promise to someone if you can't able to fulfill it. 
