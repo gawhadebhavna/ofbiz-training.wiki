@@ -41,7 +41,7 @@ insert into Order_Header(order_Id,order_Name,sales_Channel_Enum_Id,placed_Date,a
 "statusId" : "ORDER_APPROVED" } ]
 
 
-**Query to insert**
+# Query to insert
 
 insert into Order_Item(order_Id,order_Item_Seq_Id,order_Item_Type_Id,product_Id,quantity,unit_Price,item_Description,status_Id) values('100000','00001','PRODUCT_ORDER_ITEM','WG-1111',15.0,59.99,'Micro Chrome Widget','ORDER_APPROVED')
 
